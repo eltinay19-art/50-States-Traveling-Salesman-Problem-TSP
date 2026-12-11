@@ -1,4 +1,4 @@
-# 50 U.S. States — Shortest Round-Trip Route (TSP)
+# 50 States Traveling Salesman Problem (TSP)
 
 A Python optimization system that finds — and **mathematically certifies** — the
 shortest closed tour visiting each of the 50 U.S. states exactly once, under a
