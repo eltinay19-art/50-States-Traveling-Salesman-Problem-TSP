@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local dependency folder (pip install --target)
+pylibs/
+
+# Run logs
+*.log
